@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Maria Eduarda ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+
+<style>
+#surpresa{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.55);
+  z-index:9999;
+  padding:24px;
+  overflow:auto;
+}
+#surpresa .cartinha{
+  max-width:720px;
+  margin:50px auto;
+  background:#fff7fb;
+  color:#5a1832;
+  border-radius:28px;
+  padding:32px;
+  box-shadow:0 20px 60px rgba(0,0,0,.35);
+  line-height:1.75;
+  font-size:18px;
+}
+#surpresa .fechar{
+  border:0;
+  border-radius:999px;
+  padding:12px 20px;
+  background:#ff4f8b;
+  color:white;
+  font-weight:700;
+  cursor:pointer;
+}
+</style>
+
+</head>
+<body>
+  <div class="hearts" id="hearts"></div>
+
+  <main class="app">
+    <section class="hero card">
+      <p class="tag">Desde 02/07/2022</p>
+      <h1>Maria Eduarda, esse cantinho é só nosso ❤️</h1>
+      <p class="frase">“Com você, até os dias simples viram as minhas melhores lembranças.”</p>
+      <button id="startBtn" onclick="mostrarSurpresa()">Tocar nossa surpresa ✨</button>
+    </section>
+
+    <section class="card contador">
+      <h2>Nosso tempo juntos</h2>
+      <div class="tempo">
+        <div><strong id="anos">0</strong><span>anos</span></div>
+        <div><strong id="dias">0</strong><span>dias</span></div>
+        <div><strong id="horas">0</strong><span>horas</span></div>
+        <div><strong id="minutos">0</strong><span>min</span></div>
+      </div>
+    </section>
+
+    <section class="card galeria">
+      <h2>Nossas memórias</h2>
+      <div class="slider">
+        <img id="foto" src="fotos/foto1.jpeg" alt="Foto do casal" />
+        <div class="sliderBtns">
+          <button id="prev">‹</button>
+          <button id="next">›</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card carta">
+      <h2>Uma mensagem para você</h2>
+      <p>
+        Maria Eduarda, obrigado por ser meu sorriso favorito, minha paz e minha melhor companhia.
+        Desde 02/07/2022, cada momento ao seu lado ficou mais bonito. Eu te amo muito. ❤️
+      </p>
+      <a class="musica" href="https://www.youtube.com/watch?v=3JiMr-HgHJ8" target="_blank" rel="noopener">Ouvir Nossa Música  ❤️🎵</a>
+    </section>
+  </main>
+
+  <div class="modal" id="modal">
+    <div class="modalBox">
+      <h2>Surpresa desbloqueada 💌</h2>
+      <p> <h2>💌 Minha cartinha para você</h2>
+<p>Eu poderia escrever centenas de linhas tentando explicar o quanto você é importante para mim, mas a verdade é que nenhuma delas conseguiria mostrar exatamente o que sinto quando estou ao seu lado.</p>
+
+<p>Obrigado por cada sorriso, cada abraço, cada conversa e por transformar dias comuns em momentos especiais. Você se tornou uma das melhores partes da minha vida e, quando penso no futuro, é impossível não imaginar você nele.</p>
+
+<p>Se eu pudesse fazer um pedido hoje, seria continuar colecionando memórias ao seu lado, vivendo novas aventuras, enfrentando desafios juntos e comemorando cada conquista de juntos.</p>
+
+<p>Neste Dia dos Namorados, quero que você saiba que eu escolheria você novamente. E escolheria amanhã. E depois de amanhã também. Pra todo o sempre ❤️ Eu te amo minha princesa, minha fixo ixo, minha melhor amiga❤️.</p></p>
+      <button id="closeModal">Continuar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+
+<script>
+function mostrarSurpresa(){
+  const s = document.getElementById('surpresa');
+  if(s){ s.style.display = 'block'; }
+}
+</script>
+
+</body>
+</html>
